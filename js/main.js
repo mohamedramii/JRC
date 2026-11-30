@@ -94,24 +94,32 @@
     go(0); restart();
   }
 
-  // ---- Counters (home) ----
+  // ---- Counters (home): the numbers count up as soon as the page has opened and the row is in view ----
   var statsEl = document.querySelector(".stats");
   if (statsEl) {
-    new IntersectionObserver(function (entries, obs) {
-      if (!entries[0].isIntersecting) return;
-      obs.disconnect();
-      document.querySelectorAll("[data-count]").forEach(function (el) {
-        var target = +el.getAttribute("data-count"), start = null;
-        if (reduceMotion) { el.textContent = target; return; } // no counting up for visitors who asked for less movement
+    var counters = document.querySelectorAll("[data-count]");
+    // each number waits at its starting value (2017 starts from 2000, the others from 0)
+    counters.forEach(function (el) { el.textContent = el.getAttribute("data-from") || "0"; });
+    var countUp = function () {
+      counters.forEach(function (el) {
+        var target = +el.getAttribute("data-count"), from = +(el.getAttribute("data-from") || 0), start = null;
         function step(t) {
           if (!start) start = t;
-          var p = Math.min((t - start) / 1400, 1);
-          el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+          var p = Math.min((t - start) / 2200, 1);
+          el.textContent = Math.round(from + (target - from) * (1 - Math.pow(1 - p, 3)));
           if (p < 1) requestAnimationFrame(step);
         }
         requestAnimationFrame(step);
       });
-    }, { threshold: .4 }).observe(statsEl);
+    };
+    var whenSeen = function () {
+      new IntersectionObserver(function (entries, obs) {
+        if (!entries[0].isIntersecting) return;
+        obs.disconnect();
+        setTimeout(countUp, 350);
+      }, { threshold: .4 }).observe(statsEl);
+    };
+    if (document.readyState === "complete") whenSeen(); else window.addEventListener("load", whenSeen);
   }
 
   // ---- Animation setup: staggered cards and side-in image/text pairs ----
