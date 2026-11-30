@@ -1,0 +1,196 @@
+/* =========================================================================
+   Jordan River Center for Certified Translation (JRC) — site styles
+   Almost everything is written as Tailwind classes on the elements (app/ and components/).
+   This file holds the theme (colours, fonts), the conditions the classes use, the base rules for plain tags,
+   and the few rules that must stay rules. Both languages use it; Arabic pages set html[dir="rtl"].
+   ========================================================================= */
+
+/* Tailwind: its theme values and utility classes. Its "preflight" reset is left out on purpose:
+   the site has its own base rules below and the pages must look exactly as they did. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+/* The site has its own .container (the page's centred column), so Tailwind's utility of the same name is switched off. */
+@source not inline("container");
+
+/* ---------- Design tokens ---------- */
+/* Each value is a Tailwind theme value: --color-navy gives bg-navy, text-navy, border-navy and so on. */
+@theme {
+  --color-navy: #131646;
+  --color-sky: #3db9ff;         /* round 5: the top-bar social icons */
+  --color-blue: #252df4;        /* the client's brand blue (round 2): every blue background, button and accent */
+  --color-brand-red: #ce1122;   /* the client's brand red, used only where she named it */
+  --color-gold: #d5ca99;
+  --color-ink: #131646;
+  --color-muted: #474f6b;
+  --color-line: #e4e8f2;
+  --color-bg: #ffffff;
+  --color-bg-soft: #f4f6fb;
+  --color-whatsapp: #25d366;
+  --radius-card: 14px;
+  --shadow-card: 0 10px 30px rgba(11, 22, 64, .08);
+  --font-head: var(--f-playfair), "Playfair Display", Georgia, serif;
+  --font-body: var(--f-inter), "Inter", system-ui, sans-serif;
+  --breakpoint-sm: 641px;
+  --breakpoint-md: 961px;
+  --breakpoint-lg: 1081px;
+  --breakpoint-xl: 1341px;
+}
+
+/* Conditions the classes use: the page's language, and hover and the two drawn pieces of an element written plainly */
+@custom-variant ar (html[lang="ar"] &);
+@custom-variant en (html[lang="en"] &);
+@custom-variant rtl (html[dir="rtl"] &);
+@custom-variant hover (&:hover);
+@custom-variant before (&::before);
+@custom-variant after (&::after);
+/* Screen widths, with the meaning they have always had on this site: max-640 is "640px wide or narrower".
+   Declared from the widest max to the narrowest and from the narrowest min to the widest, so a narrower rule wins. */
+@custom-variant max-1489 (@media (max-width: 1489px));
+@custom-variant max-1340 (@media (max-width: 1340px));
+@custom-variant max-1279 (@media (max-width: 1279px));
+@custom-variant max-1269 (@media (max-width: 1269px));
+@custom-variant max-1080 (@media (max-width: 1080px));
+@custom-variant max-1079 (@media (max-width: 1079px));
+@custom-variant max-1024 (@media (max-width: 1024px));
+@custom-variant max-960 (@media (max-width: 960px));
+@custom-variant max-900 (@media (max-width: 900px));
+@custom-variant max-640 (@media (max-width: 640px));
+@custom-variant max-380 (@media (max-width: 380px));
+@custom-variant min-381 (@media (min-width: 381px));
+@custom-variant min-641 (@media (min-width: 641px));
+@custom-variant min-961 (@media (min-width: 961px));
+@custom-variant min-1080 (@media (min-width: 1080px));
+@custom-variant min-1081 (@media (min-width: 1081px));
+@custom-variant min-1270 (@media (min-width: 1270px));
+@custom-variant min-1341 (@media (min-width: 1341px));
+@custom-variant min-1360 (@media (min-width: 1360px));
+
+/* ---------- Base: the page itself and plain tags. Everything else is written as classes on the elements. ---------- */
+@layer base {
+:root { --navy: var(--color-navy); --sky: var(--color-sky); --blue: var(--color-blue); --brand-red: var(--color-brand-red); --gold: var(--color-gold); --gold-2: var(--color-gold); --ink: var(--color-ink); --muted: var(--color-muted); --burgundy: var(--color-brand-red); --red: var(--color-brand-red); --red-bright: var(--color-brand-red); --red-light: var(--color-brand-red); --line: var(--color-line); --bg: var(--color-bg); --bg-soft: var(--color-bg-soft); --radius: var(--radius-card); --shadow: var(--shadow-card); }
+html[lang="ar"] { --font-head: var(--f-cairo), "Cairo", "Tajawal", sans-serif; --font-body: var(--f-cairo), "Cairo", "Tajawal", sans-serif; }
+* { box-sizing: border-box; margin: 0px; padding: 0px; }
+html { scroll-behavior: smooth; overflow-x: clip; }
+body { font-family: var(--font-body); color: var(--ink); background: var(--bg); font-size: 17px; font-weight: 500; line-height: 1.7; overflow-x: hidden; }
+html[lang="ar"] body { font-size: 18px; font-weight: 600; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 700; line-height: 1.2; color: var(--navy); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+p { text-align: justify; }
+/* phones: text lines up at the start again (justified lines in a narrow column pull the words far apart) */
+@media (max-width: 640px) {
+  p, li { text-align: start; }
+}
+}
+
+/* ---------- Rules that stay rules ----------
+   The classes the script adds for the movement on scroll (components/Enhance.tsx), and the few properties whose
+   value depends on two states meeting (hovered and revealed, menu open and focused …). Everything else about
+   these elements is written as classes on them. */
+@layer components {
+.nav { gap: 28px; }
+.subnav { display: grid; }
+.hero-slide { transform: scale(1.06); }
+.hero-slide.active { transform: scale(1); }
+.img-interpreters { background-image: url("/assets/hero-interpreters.webp"); }
+html[dir="rtl"] .img-interpreters { background-image: url("/assets/hero-interpreters-rtl.webp"); }
+.img-military { background-image: url("/assets/hero-military-team.webp"); }
+html[dir="rtl"] .img-military { background-image: url("/assets/hero-military-team-rtl.webp"); }
+@media (max-width: 900px) {
+  .img-interpreters { background-image: url("/assets/hero-interpreters-sm.webp"); }
+  html[dir="rtl"] .img-interpreters { background-image: url("/assets/hero-interpreters-rtl-sm.webp"); }
+  .img-military { background-image: url("/assets/hero-military-team-sm.webp"); }
+  html[dir="rtl"] .img-military { background-image: url("/assets/hero-military-team-rtl-sm.webp"); }
+}
+.hero-slide.later { background-image: none !important; }
+.stamp { transform: rotate(var(--r, 0deg)); }
+.stamps .stamp.reveal { opacity: 0; transform: rotate(var(--r, 0deg)) scale(1.35); transition: opacity 0.35s, transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.stamps .stamp.reveal.in { opacity: 1; transform: rotate(var(--r, 0deg)); }
+.stamps .stamp.reveal.in:hover { transform: rotate(var(--r, 0deg)) translateY(-6px) scale(1.04); transition-delay: 0s; }
+.about-media:hover img { transform: scale(1.05); }
+.about-media.whole:hover img { transform: none; }
+.vm-card { transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s; }
+.vm-grid .vm-card:hover { transform: translateY(-6px); }
+.vm-card:hover::before { transform: scale(1.25); }
+.value { transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s; }
+.value:hover { transform: translateY(-6px); }
+.value:hover .ico { transform: translateY(-4px) rotate(-6deg) scale(1.06); }
+.values .value.scatter { opacity: 0; transform: translate(var(--sx, 0), var(--sy, 0)) rotate(var(--sr, 0deg)) scale(.85); transition: transform 2.6s cubic-bezier(0.16, 0.8, 0.2, 1), opacity 1.8s, box-shadow 0.25s, border-color 0.25s; }
+.values .value.scatter.in { opacity: 1; transform: none; }
+.values .value.scatter.in:hover { transform: translateY(-6px); transition-duration: 0.25s; }
+.svc { transition: transform 0.3s; }
+.services-main .svc:hover { transform: translateY(-8px); }
+.svc:hover .ico { transform: translateY(-4px) rotate(-6deg) scale(1.06); }
+.doc { transition: box-shadow 0.25s, border-color 0.25s; }
+.doc:hover .doc-head .ico { transform: translateY(-4px) rotate(-6deg) scale(1.06); }
+.lang-card { transition: 0.25s; }
+.lang-grid .lang-card:hover { transform: translateY(-4px); }
+.lang-card:hover .swap { transform: rotate(180deg); }
+.ind { transition: transform 0.3s, box-shadow 0.3s; }
+.ind-grid .ind:hover { transform: translateY(-6px); }
+.faq-item { transition: box-shadow 0.25s, border-color 0.25s; }
+.client { transition: box-shadow 0.25s, transform 0.25s, border-color 0.25s; }
+.clients-grid .client:hover { transform: translateY(-4px); }
+.client:hover .client-logo img { transform: scale(1.05); }
+.post-grid .post-card:hover { transform: translateY(-6px); }
+.c-item:hover .ico { transform: translateY(-4px) rotate(-6deg) scale(1.06); }
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.8s, transform 0.8s; }
+.reveal.in { opacity: 1; transform: none; }
+.reveal.from-start { transform: translateX(-44px); }
+.reveal.from-end { transform: translateX(44px); }
+html[dir="rtl"] .reveal.from-start { transform: translateX(44px); }
+html[dir="rtl"] .reveal.from-end { transform: translateX(-44px); }
+.reveal.from-start.in, .reveal.from-end.in, html[dir="rtl"] .reveal.from-start.in, html[dir="rtl"] .reveal.from-end.in { transform: none; }
+.reveal.zoom { transform: scale(0.94); }
+.reveal.zoom.in { transform: none; }
+.ind.reveal { transition: transform 0.3s, box-shadow 0.3s; }
+.vm-card.reveal { transition: opacity 0.8s, transform 0.35s, box-shadow 0.35s, border-color 0.35s; }
+@media (max-width: 1340px) {
+  .nav { gap: 22px; }
+}
+@media (max-width: 1080px) {
+  .nav { gap: 16px; }
+}
+@media (max-width: 960px) {
+  .nav { gap: 18px; transform: translateX(110%); }
+  html[dir="rtl"] .nav { transform: translateX(-110%); }
+  .nav.open { transform: none !important; }
+  .subnav, .has-sub:hover .subnav, .has-sub:focus-within .subnav { display: none; }
+  .has-sub.open .subnav { display: grid; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .reveal.from-start, .reveal.from-end, .reveal.zoom, html[dir="rtl"] .reveal.from-start, html[dir="rtl"] .reveal.from-end { opacity: 1; transform: none; transition: none; }
+  .values .value.scatter { opacity: 1; transform: none; }
+  .hero-slide { transform: none !important; }
+  .stamps .stamp.reveal, .stamps .stamp.reveal.in, .stamps .stamp.reveal.in:hover { opacity: 1; transform: rotate(var(--r, 0deg)); transition: none; }
+  .svc:hover .ico, .value:hover .ico, .doc:hover .doc-head .ico, .c-item:hover .ico, .ind-grid .ind:hover, .services-main .svc:hover, .lang-grid .lang-card:hover, .clients-grid .client:hover, .post-grid .post-card:hover, .lang-card:hover .swap, .vm-grid .vm-card:hover, .vm-card:hover::before, .client:hover .client-logo img, .about-media:hover img { transform: none; }
+}
+@media (min-width: 641px) {
+  .value { flex: 0 1 calc(25% - 13.5px); }
+}
+@media (min-width: 641px) and (max-width: 1080px) {
+  .value { flex-basis: calc(33.3333% - 12px); }
+}
+@media (min-width: 1341px) {
+  .nav { gap: 24px; }
+}
+@media (min-width: 961px) and (max-width: 1080px) {
+  .nav { gap: 12px; }
+}
+}
+
+/* ---------- Named movements ---------- */
+@keyframes stampPress {
+  0% { transform: rotate(var(--r, 0deg)) translateY(-10px) scale(1.06); }
+  45% { transform: rotate(var(--r, 0deg)) scale(.92); }
+  100% { transform: rotate(var(--r, 0deg)) scale(1); }
+}
+@keyframes fadeUp { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pulseRing { 0% { transform: scale(1); opacity: .55; } 100% { transform: scale(1.7); opacity: 0; } }
+@keyframes heroProgress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
