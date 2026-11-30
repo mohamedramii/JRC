@@ -30,25 +30,25 @@ export default async function Header({ lang, page, name }: { lang: Lang; page: s
           </div>
           <div className="socials flex gap-[10px] max-640:gap-[8px] max-380:gap-[6px]">
             <a className="w-[46px] h-[46px] rounded-[50%] grid place-items-center bg-white text-[#1877f2] [transition:background_.2s,color_.2s,transform_.2s] hover:bg-brand-red hover:text-white hover:[transform:translateY(-2px)] max-640:w-[38px] max-640:h-[38px] max-380:w-[35px] max-380:h-[35px]" href="https://www.facebook.com/jrctranslation/" target="_blank" rel="noopener" aria-label="Facebook">
-              <svg className="w-[23px] h-[23px] fill-current max-640:w-[20px] max-640:h-[20px] max-380:w-[18px] max-380:h-[18px]">
+              <svg className="w-[30px] h-[30px] fill-current max-640:w-[25px] max-640:h-[25px] max-380:w-[23px] max-380:h-[23px]">
                 <use href="#s-fb" />
               </svg>
             </a>
             {" "}
             <a className="w-[46px] h-[46px] rounded-[50%] grid place-items-center bg-white text-[#e4405f] [transition:background_.2s,color_.2s,transform_.2s] hover:bg-brand-red hover:text-white hover:[transform:translateY(-2px)] max-640:w-[38px] max-640:h-[38px] max-380:w-[35px] max-380:h-[35px]" href="https://www.instagram.com/jrctranslation/" target="_blank" rel="noopener" aria-label="Instagram">
-              <svg className="w-[23px] h-[23px] fill-current max-640:w-[20px] max-640:h-[20px] max-380:w-[18px] max-380:h-[18px]">
+              <svg className="w-[30px] h-[30px] fill-current max-640:w-[25px] max-640:h-[25px] max-380:w-[23px] max-380:h-[23px]">
                 <use href="#s-ig" />
               </svg>
             </a>
             {" "}
             <a className="w-[46px] h-[46px] rounded-[50%] grid place-items-center bg-white text-[#0a66c2] [transition:background_.2s,color_.2s,transform_.2s] hover:bg-brand-red hover:text-white hover:[transform:translateY(-2px)] max-640:w-[38px] max-640:h-[38px] max-380:w-[35px] max-380:h-[35px]" href="https://www.linkedin.com/company/jordan-river-center-for-certified-translation/home/" target="_blank" rel="noopener" aria-label="LinkedIn">
-              <svg className="w-[23px] h-[23px] fill-current max-640:w-[20px] max-640:h-[20px] max-380:w-[18px] max-380:h-[18px]">
+              <svg className="w-[30px] h-[30px] fill-current max-640:w-[25px] max-640:h-[25px] max-380:w-[23px] max-380:h-[23px]">
                 <use href="#s-in" />
               </svg>
             </a>
             {" "}
             <a className="w-[46px] h-[46px] rounded-[50%] grid place-items-center bg-white text-[#25d366] [transition:background_.2s,color_.2s,transform_.2s] hover:bg-brand-red hover:text-white hover:[transform:translateY(-2px)] max-640:w-[38px] max-640:h-[38px] max-380:w-[35px] max-380:h-[35px]" href="https://wa.me/962776053228" target="_blank" rel="noopener" aria-label="WhatsApp">
-              <svg className="w-[23px] h-[23px] fill-current max-640:w-[20px] max-640:h-[20px] max-380:w-[18px] max-380:h-[18px]">
+              <svg className="w-[30px] h-[30px] fill-current max-640:w-[25px] max-640:h-[25px] max-380:w-[23px] max-380:h-[23px]">
                 <use href="#s-wa" />
               </svg>
             </a>
@@ -56,9 +56,9 @@ export default async function Header({ lang, page, name }: { lang: Lang; page: s
         </div>
       </div>
       <header className="header sticky top-0 z-[50] bg-[color:rgba(255,255,255,.96)] [backdrop-filter:blur(8px)] border-b [border-bottom-style:solid] border-b-line [transition:box-shadow_.2s] [&.scrolled]:[box-shadow:rgba(11,22,64,.08)_0px_6px_24px]">
-        <div className="container w-[min(1200px,100%_-_32px)] mx-auto flex items-center justify-between h-[82px] gap-[20px] [transition:height_.3s] [.header.scrolled_&]:h-[68px] max-380:gap-[10px] min-1341:w-[min(1280px,100%_-_32px)] min-961:max-1080:w-[calc(100%_-_24px)] min-961:max-1080:gap-[14px]">
+        <div className="container w-[min(1200px,100%_-_32px)] mx-auto flex items-center justify-between h-[100px] max-640:h-[82px] gap-[20px] [transition:height_.3s] [.header.scrolled_&]:h-[80px] max-640:[.header.scrolled_&]:h-[68px] max-380:gap-[10px] min-1341:w-[min(1280px,100%_-_32px)] min-961:max-1080:w-[calc(100%_-_24px)] min-961:max-1080:gap-[14px]">
           <Link href={`/${lang}/`} className="brand flex items-center gap-[12px] max-380:gap-[8px]">
-            <Image className="w-[64px] h-[64px] rounded-[0px] [transition:width_.3s,height_.3s] [.header.scrolled_.brand_&]:w-[54px] [.header.scrolled_.brand_&]:h-[54px] max-640:w-[46px] max-640:h-[46px] max-640:[.header.scrolled_.brand_&]:w-[46px] max-640:[.header.scrolled_.brand_&]:h-[46px]" src="/assets/logo.svg" alt={t("altJordanRiverCenterFor")} width={52} height={52} unoptimized loading="eager" />
+            <Image className="w-[86px] h-[86px] rounded-[0px] [transition:width_.3s,height_.3s] [.header.scrolled_.brand_&]:w-[68px] [.header.scrolled_.brand_&]:h-[68px] max-640:w-[58px] max-640:h-[58px] max-640:[.header.scrolled_.brand_&]:w-[52px] max-640:[.header.scrolled_.brand_&]:h-[52px]" src="/assets/logo.svg" alt={t("altJordanRiverCenterFor")} width={52} height={52} unoptimized loading="eager" />
             <div className="brand-text leading-[1.25]">
               <strong className="block font-head text-navy text-[16px] max-640:text-[14px] max-380:text-[12.5px]">{t.rich("jordanRiverCenterForCertified", {
                 span: (chunks) => <span className="block">{chunks}</span>,
