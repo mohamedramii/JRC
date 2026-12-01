@@ -173,9 +173,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-award" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("experienceAndProfessionalism")}</span>
-                </h4>
+                </h3>
                 <p className="text-[15.5px] text-muted text-center">
                   <span>{t("extensiveTranslationExpertise")}</span>
                 </p>
@@ -186,9 +186,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-check" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("certifiedAndReliableTranslations")}</span>
-                </h4>
+                </h3>
                 <p className="text-[15.5px] text-muted text-center">
                   <span>{t("accuracyAndOfficialRecognition")}</span>
                 </p>
@@ -199,9 +199,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-users" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("qualifiedAndSpecializedTeam")}</span>
-                </h4>
+                </h3>
                 <p className="text-[15.5px] text-muted text-center">
                   <span>{t("expertsAcrossLanguagesAndFields")}</span>
                 </p>
@@ -212,9 +212,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-globe" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("comprehensiveServices")}</span>
-                </h4>
+                </h3>
                 <p className="text-[15.5px] text-muted text-center">
                   <span>{t("completeLanguageSolutions")}</span>
                 </p>
@@ -225,9 +225,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-lock" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("confidentialityAndDataProtection")}</span>
-                </h4>
+                </h3>
                 <p className="text-[15.5px] text-muted text-center">
                   <span>{t("completeDocumentPrivacy")}</span>
                 </p>
@@ -238,9 +238,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-clock" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("timelyDelivery")}</span>
-                </h4>
+                </h3>
                 <p className="text-[15.5px] text-muted text-center">
                   <span>{t("alwaysMeetingDeadlines")}</span>
                 </p>
@@ -251,9 +251,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-receipt" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("competitivePricing")}</span>
-                </h4>
+                </h3>
                 <p className="text-[15.5px] text-muted text-center">
                   <span>{t("qualityServicesAtAffordableRates")}</span>
                 </p>

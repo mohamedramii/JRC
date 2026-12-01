@@ -118,9 +118,9 @@ export default async function Page({ params }: Props) {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-body text-[16.5px] font-bold mb-[2px]">
+                    <h3 className="font-body text-[16.5px] font-bold mb-[2px]">
                       <span>{t("phoneWhatsapp")}</span>
-                    </h4>
+                    </h3>
                     <a className="text-muted text-[16px] hover:text-blue" href="tel:+962776053228" dir="ltr">+962-776053228</a>
                   </div>
                 </div>
@@ -131,9 +131,9 @@ export default async function Page({ params }: Props) {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-body text-[16.5px] font-bold mb-[2px]">
+                    <h3 className="font-body text-[16.5px] font-bold mb-[2px]">
                       <span>{t("email")}</span>
-                    </h4>
+                    </h3>
                     <a className="text-muted text-[16px] hover:text-blue" href="mailto:info@jrc-translation.com">info@jrc-translation.com</a>
                   </div>
                 </div>
@@ -144,9 +144,9 @@ export default async function Page({ params }: Props) {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-body text-[16.5px] font-bold mb-[2px]">
+                    <h3 className="font-body text-[16.5px] font-bold mb-[2px]">
                       <span>{t("office")}</span>
-                    </h4>
+                    </h3>
                     <p className="text-muted text-[16px] text-start">{t("queenRaniaAlAbdullahStreet")}</p>
                     <a className="map-link text-navy text-[16px] inline-flex items-center gap-[6px] min-h-[44px] mt-[6px] font-bold underline [text-underline-offset:4px] hover:text-blue" href="https://maps.app.goo.gl/UBt6GQNepTBSjN7G9" target="_blank" rel="noopener">
                       <svg className="icon w-[18px] h-[18px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.8] [stroke-linecap:round] [stroke-linejoin:round]">
@@ -163,9 +163,9 @@ export default async function Page({ params }: Props) {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-body text-[16.5px] font-bold mb-[2px]">
+                    <h3 className="font-body text-[16.5px] font-bold mb-[2px]">
                       <span>{t("followUs")}</span>
-                    </h4>
+                    </h3>
                     <p className="text-muted text-[16px] text-start"><a className="text-muted text-[16px] hover:text-blue" href="https://www.facebook.com/jrctranslation/" target="_blank" rel="noopener">Facebook</a> · <a className="text-muted text-[16px] hover:text-blue" href="https://www.instagram.com/jrctranslation/" target="_blank" rel="noopener">Instagram</a> · <a className="text-muted text-[16px] hover:text-blue" href="https://www.linkedin.com/company/jordan-river-center-for-certified-translation/home/" target="_blank" rel="noopener">LinkedIn</a></p>
                   </div>
                 </div>

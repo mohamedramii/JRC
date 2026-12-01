@@ -159,7 +159,7 @@ export default async function Header({ lang, page, name }: { lang: Lang; page: s
               </svg>
               <span className="max-1340:absolute max-1340:w-[1px] max-1340:h-[1px] max-1340:overflow-hidden max-1340:[clip-path:inset(50%)] max-1340:whitespace-nowrap" dir="ltr">+962-776053228</span>
             </a>
-            <Link className="lang-toggle border-[3px] border-solid border-blue bg-white rounded-[999px] py-[8px] px-[14px] font-semibold text-[14px] cursor-pointer inline-flex gap-[6px] items-center text-navy [font-family:var(--f-cairo),var(--f-inter),'Cairo','Inter',sans-serif] whitespace-nowrap hover:border-blue max-380:py-[6px] max-380:px-[8px]" href={altPath}>
+            <Link prefetch={false} className="lang-toggle border-[3px] border-solid border-blue bg-white rounded-[999px] py-[8px] px-[14px] font-semibold text-[14px] cursor-pointer inline-flex gap-[6px] items-center text-navy [font-family:var(--f-cairo),var(--f-inter),'Cairo','Inter',sans-serif] whitespace-nowrap hover:border-blue max-380:py-[6px] max-380:px-[8px]" href={altPath}>
               <svg className="icon w-[1.1em] h-[1.1em] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.8] [stroke-linecap:round] [stroke-linejoin:round]">
                 <use href="#i-globe" />
               </svg>

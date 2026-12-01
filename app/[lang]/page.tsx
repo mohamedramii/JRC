@@ -39,11 +39,13 @@ export default async function Page({ params }: Props) {
   const t = await getTranslations({ locale: lang, namespace: "home" });
   return (
     <>
+      <link rel="preload" as="image" fetchPriority="high" media="(max-width: 900px)" href={`/assets/hero-certified-client${lang === "ar" ? "-ar-v2" : ""}-sm.webp`} />
+      <link rel="preload" as="image" fetchPriority="high" media="(min-width: 900.02px)" href={`/assets/hero-certified-client${lang === "ar" ? "-ar-v2" : ""}.webp`} />
       <Sprite />
       <Header lang={lang} page="home" name="index" />
       <main>
         <section className="hero relative min-h-[min(60vh,520px)] flex items-center text-white overflow-hidden bg-navy after:[content:''] after:absolute after:inset-0 after:[background:linear-gradient(0deg,var(--navy)_0,rgba(11,22,64,0)_150px),linear-gradient(90deg,rgba(11,22,64,.94)_0%,rgba(11,22,64,.78)_45%,rgba(11,22,64,.35)_100%)] ar:after:[background:linear-gradient(0deg,var(--navy)_0,rgba(11,22,64,0)_150px),linear-gradient(270deg,rgba(11,22,64,.94)_0%,rgba(11,22,64,.78)_45%,rgba(11,22,64,.35)_100%)] max-640:after:[background:linear-gradient(0deg,var(--navy)_0,rgba(11,22,64,0)_150px),rgba(11,22,64,.76)] max-640:ar:after:[background:linear-gradient(0deg,var(--navy)_0,rgba(11,22,64,0)_150px),rgba(11,22,64,.76)] max-640:flex-col max-640:items-stretch" id="home">
-          <div className="hero-slide img-certified absolute inset-0 bg-cover bg-center opacity-[0] [transition:opacity_1.2s,transform_7s] [will-change:transform,background-position] [background-image:url('/assets/hero-certified-client.webp')] [&.active]:opacity-[1] rtl:[background-image:url('/assets/hero-certified-client-ar-v2.webp')] max-900:[background-image:url('/assets/hero-certified-client-sm.webp')] max-900:rtl:[background-image:url('/assets/hero-certified-client-ar-v2-sm.webp')] motion-reduce:[transition:opacity_.3s]" style={{ backgroundPosition: "72% 30%" }} />
+          <div className="hero-slide img-certified active absolute inset-0 bg-cover bg-center opacity-[0] [transition:opacity_1.2s,transform_7s] [will-change:transform,background-position] [background-image:url('/assets/hero-certified-client.webp')] [&.active]:opacity-[1] rtl:[background-image:url('/assets/hero-certified-client-ar-v2.webp')] max-900:[background-image:url('/assets/hero-certified-client-sm.webp')] max-900:rtl:[background-image:url('/assets/hero-certified-client-ar-v2-sm.webp')] motion-reduce:[transition:opacity_.3s]" style={{ backgroundPosition: "72% 30%" }} />
           <div className="hero-slide img-interpreters later absolute inset-0 bg-cover bg-center opacity-[0] [transition:opacity_1.2s,transform_7s] [will-change:transform,background-position] [&.active]:opacity-[1] motion-reduce:[transition:opacity_.3s]" style={{ backgroundPosition: "center 30%" }} />
           <div className="hero-slide img-military later absolute inset-0 bg-cover bg-center opacity-[0] [transition:opacity_1.2s,transform_7s] [will-change:transform,background-position] [&.active]:opacity-[1] motion-reduce:[transition:opacity_.3s]" style={{ backgroundPosition: "center 35%" }} />
           <div className="container w-[min(1200px,100%_-_32px)] mx-auto relative z-[2] pt-[46px] px-0 pb-[124px] max-640:pt-[48px] max-640:px-0 max-640:pb-[20px] max-640:my-auto">
@@ -101,27 +103,27 @@ export default async function Page({ params }: Props) {
               </svg>
               <span className="sr absolute w-[1px] h-[1px] overflow-hidden [clip-path:inset(50%)] whitespace-nowrap">{t("nextPicture")}</span>
             </button>
-            <div className="hero-dots flex items-center gap-[4px] pe-[14px] border-e [border-inline-end-style:solid] border-e-[color:rgba(255,255,255,.25)] max-640:pe-[10px]">
-              <button className="relative w-[22px] h-[24px] p-0 [border:0px] bg-transparent cursor-pointer [transition:width_.3s] before:[content:''] before:absolute before:[inset-inline:0px] before:top-[10px] before:h-[4px] before:rounded-[4px] before:bg-[color:rgba(255,255,255,.4)] after:[content:''] after:absolute after:[inset-inline:0px] after:top-[10px] after:h-[4px] after:rounded-[4px] [.hero-dots_&.active]:w-[42px] [.hero-dots_&.active]:after:bg-brand-red [.hero-dots_&.active]:after:[transform-origin:left_center] [.hero-dots_&.active]:after:[animation:heroProgress_6s_linear_forwards] rtl:[.hero-dots_&.active]:after:[transform-origin:right_center] focus-visible:[outline:#fff_solid_2px] focus-visible:[outline-offset:2px] focus-visible:rounded-[4px] max-640:w-[16px] max-640:[.hero-dots_&.active]:w-[28px] motion-reduce:[.hero-dots_&.active]:after:[animation:none]" type="button" aria-label="Slide 1" />
-              <button className="relative w-[22px] h-[24px] p-0 [border:0px] bg-transparent cursor-pointer [transition:width_.3s] before:[content:''] before:absolute before:[inset-inline:0px] before:top-[10px] before:h-[4px] before:rounded-[4px] before:bg-[color:rgba(255,255,255,.4)] after:[content:''] after:absolute after:[inset-inline:0px] after:top-[10px] after:h-[4px] after:rounded-[4px] [.hero-dots_&.active]:w-[42px] [.hero-dots_&.active]:after:bg-brand-red [.hero-dots_&.active]:after:[transform-origin:left_center] [.hero-dots_&.active]:after:[animation:heroProgress_6s_linear_forwards] rtl:[.hero-dots_&.active]:after:[transform-origin:right_center] focus-visible:[outline:#fff_solid_2px] focus-visible:[outline-offset:2px] focus-visible:rounded-[4px] max-640:w-[16px] max-640:[.hero-dots_&.active]:w-[28px] motion-reduce:[.hero-dots_&.active]:after:[animation:none]" type="button" aria-label="Slide 2" />
-              <button className="relative w-[22px] h-[24px] p-0 [border:0px] bg-transparent cursor-pointer [transition:width_.3s] before:[content:''] before:absolute before:[inset-inline:0px] before:top-[10px] before:h-[4px] before:rounded-[4px] before:bg-[color:rgba(255,255,255,.4)] after:[content:''] after:absolute after:[inset-inline:0px] after:top-[10px] after:h-[4px] after:rounded-[4px] [.hero-dots_&.active]:w-[42px] [.hero-dots_&.active]:after:bg-brand-red [.hero-dots_&.active]:after:[transform-origin:left_center] [.hero-dots_&.active]:after:[animation:heroProgress_6s_linear_forwards] rtl:[.hero-dots_&.active]:after:[transform-origin:right_center] focus-visible:[outline:#fff_solid_2px] focus-visible:[outline-offset:2px] focus-visible:rounded-[4px] max-640:w-[16px] max-640:[.hero-dots_&.active]:w-[28px] motion-reduce:[.hero-dots_&.active]:after:[animation:none]" type="button" aria-label="Slide 3" />
+            <div className="hero-dots flex items-center gap-[4px] pe-[14px] border-e [border-inline-end-style:solid] border-e-[color:rgba(255,255,255,.25)] max-640:pe-[6px] max-640:gap-0 max-640:ms-[-4px]">
+              <button className="active relative w-[22px] h-[24px] p-0 [border:0px] bg-transparent cursor-pointer [transition:width_.3s] before:[content:''] before:absolute before:[inset-inline:0px] before:top-[10px] before:h-[4px] before:rounded-[4px] before:bg-[color:rgba(255,255,255,.4)] after:[content:''] after:absolute after:[inset-inline:0px] after:top-[10px] after:h-[4px] after:rounded-[4px] [.hero-dots_&.active]:w-[42px] [.hero-dots_&.active]:after:bg-brand-red [.hero-dots_&.active]:after:[transform-origin:left_center] [.hero-dots_&.active]:after:[animation:heroProgress_6s_linear_forwards] rtl:[.hero-dots_&.active]:after:[transform-origin:right_center] focus-visible:[outline:#fff_solid_2px] focus-visible:[outline-offset:2px] focus-visible:rounded-[4px] max-640:w-[24px] max-640:before:[inset-inline:4px] max-640:after:[inset-inline:4px] max-640:[.hero-dots_&.active]:w-[36px] motion-reduce:[.hero-dots_&.active]:after:[animation:none]" type="button" aria-label="Slide 1" />
+              <button className="relative w-[22px] h-[24px] p-0 [border:0px] bg-transparent cursor-pointer [transition:width_.3s] before:[content:''] before:absolute before:[inset-inline:0px] before:top-[10px] before:h-[4px] before:rounded-[4px] before:bg-[color:rgba(255,255,255,.4)] after:[content:''] after:absolute after:[inset-inline:0px] after:top-[10px] after:h-[4px] after:rounded-[4px] [.hero-dots_&.active]:w-[42px] [.hero-dots_&.active]:after:bg-brand-red [.hero-dots_&.active]:after:[transform-origin:left_center] [.hero-dots_&.active]:after:[animation:heroProgress_6s_linear_forwards] rtl:[.hero-dots_&.active]:after:[transform-origin:right_center] focus-visible:[outline:#fff_solid_2px] focus-visible:[outline-offset:2px] focus-visible:rounded-[4px] max-640:w-[24px] max-640:before:[inset-inline:4px] max-640:after:[inset-inline:4px] max-640:[.hero-dots_&.active]:w-[36px] motion-reduce:[.hero-dots_&.active]:after:[animation:none]" type="button" aria-label="Slide 2" />
+              <button className="relative w-[22px] h-[24px] p-0 [border:0px] bg-transparent cursor-pointer [transition:width_.3s] before:[content:''] before:absolute before:[inset-inline:0px] before:top-[10px] before:h-[4px] before:rounded-[4px] before:bg-[color:rgba(255,255,255,.4)] after:[content:''] after:absolute after:[inset-inline:0px] after:top-[10px] after:h-[4px] after:rounded-[4px] [.hero-dots_&.active]:w-[42px] [.hero-dots_&.active]:after:bg-brand-red [.hero-dots_&.active]:after:[transform-origin:left_center] [.hero-dots_&.active]:after:[animation:heroProgress_6s_linear_forwards] rtl:[.hero-dots_&.active]:after:[transform-origin:right_center] focus-visible:[outline:#fff_solid_2px] focus-visible:[outline-offset:2px] focus-visible:rounded-[4px] max-640:w-[24px] max-640:before:[inset-inline:4px] max-640:after:[inset-inline:4px] max-640:[.hero-dots_&.active]:w-[36px] motion-reduce:[.hero-dots_&.active]:after:[animation:none]" type="button" aria-label="Slide 3" />
             </div>
             <div className="hero-captions grid max-640:flex-1">
-              <Link href={`/${lang}/certified-translation-amman/`} className="hero-caption [grid-area:1_/_1] inline-flex items-center justify-between gap-[12px] text-white font-bold text-[15.5px] opacity-[0] invisible [transform:translateY(6px)] [transition:opacity_.6s,transform_.6s,visibility_.6s] [&.active]:opacity-[1] [&.active]:visible [&.active]:[transform:none] max-640:text-[13.5px]">
+              <Link href={`/${lang}/certified-translation-amman/`} className="hero-caption active [grid-area:1_/_1] inline-flex items-center justify-between gap-[12px] text-white font-bold text-[15.5px] opacity-[0] invisible pointer-events-none [&.active]:pointer-events-auto [transform:translateY(6px)] [transition:opacity_.6s,transform_.6s,visibility_.6s] [&.active]:opacity-[1] [&.active]:visible [&.active]:[transform:none] max-640:text-[13.5px]">
                 <span>{t("certifiedTranslation2")}</span>
                 <svg className="icon flip w-[32px] h-[32px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.8] [stroke-linecap:round] [stroke-linejoin:round] p-[8px] rounded-[50%] bg-white text-navy [transition:background_.2s,color_.2s] ar:[transform:scaleX(-1)] [.hero-caption:hover_&]:bg-brand-red [.hero-caption:hover_&]:text-white">
                   <use href="#i-arrow" />
                 </svg>
               </Link>
               {" "}
-              <Link href={`/${lang}/interpretation-services-jordan/`} className="hero-caption [grid-area:1_/_1] inline-flex items-center justify-between gap-[12px] text-white font-bold text-[15.5px] opacity-[0] invisible [transform:translateY(6px)] [transition:opacity_.6s,transform_.6s,visibility_.6s] [&.active]:opacity-[1] [&.active]:visible [&.active]:[transform:none] max-640:text-[13.5px]">
+              <Link href={`/${lang}/interpretation-services-jordan/`} className="hero-caption [grid-area:1_/_1] inline-flex items-center justify-between gap-[12px] text-white font-bold text-[15.5px] opacity-[0] invisible pointer-events-none [&.active]:pointer-events-auto [transform:translateY(6px)] [transition:opacity_.6s,transform_.6s,visibility_.6s] [&.active]:opacity-[1] [&.active]:visible [&.active]:[transform:none] max-640:text-[13.5px]">
                 <span>{t("interpretation2")}</span>
                 <svg className="icon flip w-[32px] h-[32px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.8] [stroke-linecap:round] [stroke-linejoin:round] p-[8px] rounded-[50%] bg-white text-navy [transition:background_.2s,color_.2s] ar:[transform:scaleX(-1)] [.hero-caption:hover_&]:bg-brand-red [.hero-caption:hover_&]:text-white">
                   <use href="#i-arrow" />
                 </svg>
               </Link>
               {" "}
-              <Link href={`/${lang}/military-interpretation-jordan/`} className="hero-caption [grid-area:1_/_1] inline-flex items-center justify-between gap-[12px] text-white font-bold text-[15.5px] opacity-[0] invisible [transform:translateY(6px)] [transition:opacity_.6s,transform_.6s,visibility_.6s] [&.active]:opacity-[1] [&.active]:visible [&.active]:[transform:none] max-640:text-[13.5px]">
+              <Link href={`/${lang}/military-interpretation-jordan/`} className="hero-caption [grid-area:1_/_1] inline-flex items-center justify-between gap-[12px] text-white font-bold text-[15.5px] opacity-[0] invisible pointer-events-none [&.active]:pointer-events-auto [transform:translateY(6px)] [transition:opacity_.6s,transform_.6s,visibility_.6s] [&.active]:opacity-[1] [&.active]:visible [&.active]:[transform:none] max-640:text-[13.5px]">
                 <span>{t("militaryDefenseInterpretation")}</span>
                 <svg className="icon flip w-[32px] h-[32px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.8] [stroke-linecap:round] [stroke-linejoin:round] p-[8px] rounded-[50%] bg-white text-navy [transition:background_.2s,color_.2s] ar:[transform:scaleX(-1)] [.hero-caption:hover_&]:bg-brand-red [.hero-caption:hover_&]:text-white">
                   <use href="#i-arrow" />
@@ -481,9 +483,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-award" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("experienceAndProfessionalism")}</span>
-                </h4>
+                </h3>
               </div>
               <div className="value reveal bg-white border border-solid border-line rounded-card py-[28px] px-[20px] text-center hover:[box-shadow:var(--shadow-card)] hover:border-transparent">
                 <div className="ico w-[58px] h-[58px] mt-0 mx-auto mb-[14px] rounded-[50%] grid place-items-center bg-[color:rgba(37,45,244,.1)] text-blue [transition:transform_.35s_cubic-bezier(.2,.7,.2,1)]">
@@ -491,9 +493,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-check" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("certifiedAndReliableTranslations")}</span>
-                </h4>
+                </h3>
               </div>
               <div className="value reveal bg-white border border-solid border-line rounded-card py-[28px] px-[20px] text-center hover:[box-shadow:var(--shadow-card)] hover:border-transparent">
                 <div className="ico w-[58px] h-[58px] mt-0 mx-auto mb-[14px] rounded-[50%] grid place-items-center bg-[color:rgba(37,45,244,.1)] text-blue [transition:transform_.35s_cubic-bezier(.2,.7,.2,1)]">
@@ -501,9 +503,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-users" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("qualifiedAndSpecializedTeam")}</span>
-                </h4>
+                </h3>
               </div>
               <div className="value reveal bg-white border border-solid border-line rounded-card py-[28px] px-[20px] text-center hover:[box-shadow:var(--shadow-card)] hover:border-transparent">
                 <div className="ico w-[58px] h-[58px] mt-0 mx-auto mb-[14px] rounded-[50%] grid place-items-center bg-[color:rgba(37,45,244,.1)] text-blue [transition:transform_.35s_cubic-bezier(.2,.7,.2,1)]">
@@ -511,9 +513,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-globe" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("comprehensiveServices")}</span>
-                </h4>
+                </h3>
               </div>
               <div className="value reveal bg-white border border-solid border-line rounded-card py-[28px] px-[20px] text-center hover:[box-shadow:var(--shadow-card)] hover:border-transparent">
                 <div className="ico w-[58px] h-[58px] mt-0 mx-auto mb-[14px] rounded-[50%] grid place-items-center bg-[color:rgba(37,45,244,.1)] text-blue [transition:transform_.35s_cubic-bezier(.2,.7,.2,1)]">
@@ -521,9 +523,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-lock" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("confidentialityAndDataProtection")}</span>
-                </h4>
+                </h3>
               </div>
               <div className="value reveal bg-white border border-solid border-line rounded-card py-[28px] px-[20px] text-center hover:[box-shadow:var(--shadow-card)] hover:border-transparent">
                 <div className="ico w-[58px] h-[58px] mt-0 mx-auto mb-[14px] rounded-[50%] grid place-items-center bg-[color:rgba(37,45,244,.1)] text-blue [transition:transform_.35s_cubic-bezier(.2,.7,.2,1)]">
@@ -531,9 +533,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-clock" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("timelyDelivery")}</span>
-                </h4>
+                </h3>
               </div>
               <div className="value reveal bg-white border border-solid border-line rounded-card py-[28px] px-[20px] text-center hover:[box-shadow:var(--shadow-card)] hover:border-transparent min-381:max-640:col-[1_/_-1] min-381:max-640:justify-self-center min-381:max-640:w-[calc(50%_-_9px)]">
                 <div className="ico w-[58px] h-[58px] mt-0 mx-auto mb-[14px] rounded-[50%] grid place-items-center bg-[color:rgba(37,45,244,.1)] text-blue [transition:transform_.35s_cubic-bezier(.2,.7,.2,1)]">
@@ -541,9 +543,9 @@ export default async function Page({ params }: Props) {
                     <use href="#i-receipt" />
                   </svg>
                 </div>
-                <h4 className="text-[18px] mb-[6px]">
+                <h3 className="text-[18px] mb-[6px]">
                   <span>{t("competitivePricing")}</span>
-                </h4>
+                </h3>
               </div>
             </div>
           </div>
@@ -637,127 +639,127 @@ export default async function Page({ params }: Props) {
             </div>
             <div className="ind-grid flex grid-cols-[repeat(4,1fr)] gap-[16px] flex-wrap justify-center max-1080:grid-cols-[repeat(2,1fr)] max-640:grid-cols-[1fr]">
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">01</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['01']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-building" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("governmentMinistries")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("officialDocumentsTreatiesAndMemoranda")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">02</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['02']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-globe" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("embassies")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("visaImmigrationAndResidencyDocuments")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">03</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['03']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-scale" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("courtsLegalSector")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("courtsNotaryPublicOfficesAnd")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">04</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['04']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-shield" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("militarySecurityDefenseSector")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("provisionOfMilitaryInterpretersTo")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">05</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['05']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-briefcase" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("corporateCommercialSector")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("weProvideTranslationServicesFor")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">06</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['06']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-handshake" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("ngosDevelopment")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("programAndProjectDocumentationWorkshop")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">07</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['07']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-cap" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("educationResearch")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("certificatesAcademicThesesAndResearch")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">08</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['08']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-users" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("individuals")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("personalDocumentsOfficialRecordsCertificates")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">09</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['09']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-plane" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("aviationAviationSecurity")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("specializedLanguageServicesForAviation")}</span>
                 </p>
@@ -846,9 +848,9 @@ export default async function Page({ params }: Props) {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-body text-[16.5px] font-bold mb-[2px]">
+                    <h3 className="font-body text-[16.5px] font-bold mb-[2px]">
                       <span>{t("phoneWhatsapp")}</span>
-                    </h4>
+                    </h3>
                     <a className="text-muted text-[16px] hover:text-blue" href="tel:+962776053228" dir="ltr">+962-776053228</a>
                   </div>
                 </div>
@@ -859,9 +861,9 @@ export default async function Page({ params }: Props) {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-body text-[16.5px] font-bold mb-[2px]">
+                    <h3 className="font-body text-[16.5px] font-bold mb-[2px]">
                       <span>{t("email")}</span>
-                    </h4>
+                    </h3>
                     <a className="text-muted text-[16px] hover:text-blue" href="mailto:info@jrc-translation.com">info@jrc-translation.com</a>
                   </div>
                 </div>
@@ -872,9 +874,9 @@ export default async function Page({ params }: Props) {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-body text-[16.5px] font-bold mb-[2px]">
+                    <h3 className="font-body text-[16.5px] font-bold mb-[2px]">
                       <span>{t("office")}</span>
-                    </h4>
+                    </h3>
                     <p className="text-muted text-[16px] text-start">{t("queenRaniaAlAbdullahStreet")}</p>
                     <a className="map-link text-navy text-[16px] inline-flex items-center gap-[6px] min-h-[44px] mt-[6px] font-bold underline [text-underline-offset:4px] hover:text-blue" href="https://maps.app.goo.gl/UBt6GQNepTBSjN7G9" target="_blank" rel="noopener">
                       <svg className="icon w-[18px] h-[18px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.8] [stroke-linecap:round] [stroke-linejoin:round]">
@@ -891,9 +893,9 @@ export default async function Page({ params }: Props) {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-body text-[16.5px] font-bold mb-[2px]">
+                    <h3 className="font-body text-[16.5px] font-bold mb-[2px]">
                       <span>{t("followUs")}</span>
-                    </h4>
+                    </h3>
                     <p className="text-muted text-[16px] text-start"><a className="text-muted text-[16px] hover:text-blue" href="https://www.facebook.com/jrctranslation/" target="_blank" rel="noopener">Facebook</a> · <a className="text-muted text-[16px] hover:text-blue" href="https://www.instagram.com/jrctranslation/" target="_blank" rel="noopener">Instagram</a> · <a className="text-muted text-[16px] hover:text-blue" href="https://www.linkedin.com/company/jordan-river-center-for-certified-translation/home/" target="_blank" rel="noopener">LinkedIn</a></p>
                   </div>
                 </div>

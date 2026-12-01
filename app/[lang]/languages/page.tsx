@@ -185,127 +185,127 @@ export default async function Page({ params }: Props) {
             </div>
             <div className="ind-grid flex grid-cols-[repeat(4,1fr)] gap-[16px] flex-wrap justify-center max-1080:grid-cols-[repeat(2,1fr)] max-640:grid-cols-[1fr]">
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">01</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['01']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-building" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("governmentMinistries")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("officialDocumentsTreatiesAndMemoranda")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">02</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['02']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-globe" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("embassies")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("visaImmigrationAndResidencyDocuments")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">03</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['03']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-scale" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("courtsLegalSector")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("courtsNotaryPublicOfficesAnd")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">04</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['04']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-shield" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("militarySecurityDefenseSector")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("provisionOfMilitaryInterpretersTo")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">05</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['05']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-briefcase" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("corporateCommercialSector")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("weProvideTranslationServicesFor")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">06</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['06']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-handshake" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("ngosDevelopment")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("programAndProjectDocumentationWorkshop")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">07</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['07']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-cap" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("educationResearch")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("certificatesAcademicThesesAndResearch")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">08</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['08']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-users" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("individuals")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("personalDocumentsOfficialRecordsCertificates")}</span>
                 </p>
               </div>
               <div className="ind reveal relative py-[22px] px-[18px] rounded-card bg-white [box-shadow:var(--shadow-card)] overflow-hidden flex-[0_1_calc(20%_-_12.8px)] hover:[box-shadow:rgba(11,22,64,.12)_0px_18px_40px] before:[content:''] before:absolute before:[inset-inline:0px] before:top-0 before:h-[3px] before:[background:linear-gradient(90deg,var(--blue),var(--blue))] before:[transform:scaleX(0)] before:[transform-origin:left_center] before:[transition:transform_.35s] rtl:before:[transform-origin:right_center] hover:before:[transform:scaleX(1)] max-1080:basis-[calc(50%_-_8px)] max-640:basis-[100%]">
-                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)]">09</span>
+                <span className="bg-num [transition:color_.3s] absolute end-[16px] top-[8px] font-head text-[42px] font-bold text-[color:rgba(11,22,64,.05)] [.ind:hover_&]:text-[color:rgba(37,45,244,.14)] before:content-['09']" aria-hidden="true" />
                 <div className="ico [transition:color_.3s] text-blue mb-[10px] [.ind:hover_&]:text-blue">
                   <svg className="icon w-[28px] h-[28px] flex-[0_0_auto] fill-none stroke-current [stroke-width:1.5] [stroke-linecap:round] [stroke-linejoin:round]">
                     <use href="#i-plane" />
                   </svg>
                 </div>
-                <h4 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
+                <h3 className="[transition:color_.3s] text-[16px] font-body font-bold mb-[6px] min-h-[2.4em] max-640:min-h-0">
                   <span>{t("aviationAviationSecurity")}</span>
-                </h4>
+                </h3>
                 <p className="text-[14px] text-muted text-start">
                   <span>{t("specializedLanguageServicesForAviation")}</span>
                 </p>

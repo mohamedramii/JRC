@@ -49,9 +49,9 @@ export default async function Footer({ lang }: { lang: Lang }) {
               </div>
             </div>
             <div>
-              <h4 className="text-white font-body text-[16px] mb-[18px] relative pb-[10px] after:[content:''] after:absolute after:bottom-0 after:start-0 after:w-[32px] after:h-[2px] after:bg-gold">
+              <h3 className="text-white font-body text-[16px] mb-[18px] relative pb-[10px] after:[content:''] after:absolute after:bottom-0 after:start-0 after:w-[32px] after:h-[2px] after:bg-gold">
                 <span>{t("quickLinks")}</span>
-              </h4>
+              </h3>
               <ul>
                 <li className="mb-[10px]">
                   <Link className="hover:text-white hover:underline hover:[text-underline-offset:3px]" href={`/${lang}/`}>
@@ -91,9 +91,9 @@ export default async function Footer({ lang }: { lang: Lang }) {
               </ul>
             </div>
             <div className="min-1081:justify-self-center">
-              <h4 className="text-white font-body text-[16px] mb-[18px] relative pb-[10px] after:[content:''] after:absolute after:bottom-0 after:start-0 after:w-[32px] after:h-[2px] after:bg-gold">
+              <h3 className="text-white font-body text-[16px] mb-[18px] relative pb-[10px] after:[content:''] after:absolute after:bottom-0 after:start-0 after:w-[32px] after:h-[2px] after:bg-gold">
                 <span>{t("services")}</span>
-              </h4>
+              </h3>
               <ul>
                 <li className="mb-[10px]">
                   <Link className="hover:text-white hover:underline hover:[text-underline-offset:3px]" href={`/${lang}/certified-translation-amman/`}>
@@ -128,9 +128,9 @@ export default async function Footer({ lang }: { lang: Lang }) {
               </ul>
             </div>
             <div>
-              <h4 className="text-white font-body text-[16px] mb-[18px] relative pb-[10px] after:[content:''] after:absolute after:bottom-0 after:start-0 after:w-[32px] after:h-[2px] after:bg-gold">
+              <h3 className="text-white font-body text-[16px] mb-[18px] relative pb-[10px] after:[content:''] after:absolute after:bottom-0 after:start-0 after:w-[32px] after:h-[2px] after:bg-gold">
                 <span>{t("getInTouch")}</span>
-              </h4>
+              </h3>
               <ul>
                 <li className="mb-[10px]">
                   <a className="hover:text-white hover:underline hover:[text-underline-offset:3px]" href="tel:+962776053228" dir="ltr">+962-776053228</a>
