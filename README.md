@@ -7,7 +7,7 @@ Next.js (App Router) site in English and Arabic: `/en/…` and `/ar/…`.
 - `messages/en.json`, `messages/ar.json` — every text of the site (read on the server with next-intl)
 - `app/globals.css` — theme colours and fonts, the conditions the classes use, and the few rules that stay rules
 - `public/assets/` — pictures and the logo
-- `next.config.ts` — the site root opens in the visitor's language; old `.html` addresses still arrive
+- `next.config.ts` — the site root opens in Arabic; old `.html` addresses still arrive
 
 ```
 npm install

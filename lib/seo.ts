@@ -18,7 +18,7 @@ export function buildMetadata(info: PageInfo & { title: string; description: str
     keywords: info.keywords,
     alternates: {
       canonical: url,
-      languages: { en: SITE + pathOf("en", info.name), ar: SITE + pathOf("ar", info.name), "x-default": SITE + pathOf("en", info.name) },
+      languages: { en: SITE + pathOf("en", info.name), ar: SITE + pathOf("ar", info.name), "x-default": SITE + pathOf("ar", info.name) },
     },
     openGraph: {
       type: info.article ? "article" : "website",
